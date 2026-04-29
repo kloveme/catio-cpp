@@ -1,0 +1,10 @@
+prefix=/usr/local
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: catio
+Description: Asynchronous I/O library
+Version: 0.1
+Libs: -L${libdir} -lcatio
+Cflags: -I${includedir}
